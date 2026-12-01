@@ -32,7 +32,7 @@ export function MainLayout() {
           <Link to="/" className="flex items-center gap-2 group">
             <LineChart className="w-5 h-5 text-[#f0b90b]" />
             <span className="text-base font-bold tracking-tight text-white">
-              Paper<span className="text-[#f0b90b]">Trade</span>
+              Cryp<span className="text-[#f0b90b]">tion</span>
             </span>
           </Link>
         </div>
